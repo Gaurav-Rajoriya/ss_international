@@ -1,0 +1,56 @@
+[
+ {
+  "id": "macrame-bags",
+  "name": "Macramé Bags",
+  "cover": "assets/images/products/macrame-tote-bag-1.webp",
+  "desc": "Open-weave totes, knotted by hand.",
+  "intro": "Macramé bags in our catalogue use knotwork to create texture and structure, with patterned bands, braided handles and fringed edges. They suit buyers building a handmade accessories range.",
+  "craft": "The tote shown is built from repeating bands: twisted knot bars, zigzag lattices and a braided handle that echoes the body pattern. Because every band is knotted, pattern spacing and proportions are worth confirming for repeat orders.",
+  "pos": "center 62%"
+ },
+ {
+  "id": "crochet-bags",
+  "name": "Crochet Bags",
+  "cover": "assets/images/products/crochet-capybara-bag-1.webp",
+  "desc": "Colourful crochet with character.",
+  "intro": "Crochet bags bring colour and playful detail. The granny-square tote in our catalogue pairs pastel squares with brown borders and a crocheted face appliqué in each square.",
+  "craft": "Granny-square construction joins individually worked squares into one body. Each appliquéd face is made separately and attached, which gives the surface its dimensional, handmade look.",
+  "pos": "center 55%"
+ },
+ {
+  "id": "macrame-wall-hangings",
+  "name": "Macramé Wall Hangings",
+  "cover": "assets/images/products/mandala-hoop-hanging-1.webp",
+  "desc": "Dowel, hoop and tassel wall pieces.",
+  "intro": "Our wall hangings range from dowel-hung panels with long fringe to round hoop designs, a knotted mandala and a half-moon of tassels. They are sculptural pieces for interiors, retail displays and hospitality styling.",
+  "craft": "Knot patterns such as chevrons, diamonds, lattices and braids are worked cord by cord, then finished with fringe, tassels or a hoop. Cord thickness and knot density change both the drape and the character of each piece.",
+  "pos": "center 45%"
+ },
+ {
+  "id": "macrame-shelves",
+  "name": "Macramé Shelves",
+  "cover": "assets/images/products/macrame-wall-shelf-1.webp",
+  "desc": "Hanging shelves with knotted panels.",
+  "intro": "The macramé shelf pairs a wooden board with twisted suspension cords and a knotted back panel. The catalogue shows several back-panel designs, from V-shaped lattices to diamond patterns.",
+  "craft": "A wooden dowel carries the knotted panel while twisted cords support the shelf board. Back panels vary across the catalogue, so design selection is part of the enquiry.",
+  "pos": "center 30%"
+ },
+ {
+  "id": "beaded-trims",
+  "name": "Beaded Lace & Trims",
+  "cover": "assets/images/products/gold-bugle-bead-fringe-1.webp",
+  "desc": "Gold and black beaded fringe.",
+  "intro": "Beaded trims add finishing detail to garments and décor. We show a gold bugle-bead fringe on sequin-chain bands and a black corded trim with faceted bead drops.",
+  "craft": "Bugle beads and faceted drops are strung and attached to a corded or chained heading. Length, spacing and bead colour are the main variables to confirm per order.",
+  "pos": "center 50%"
+ },
+ {
+  "id": "crystal-chandeliers",
+  "name": "Crystal Chandeliers",
+  "cover": "assets/images/products/bead-column-chandeliers-1.webp",
+  "desc": "Crystal chandeliers in many forms.",
+  "intro": "Our largest range: bead-chain canopies, prism tiers, filigree rings, black and gold block bands, star and square frames, a floor-standing lamp and cylindrical bead columns.",
+  "craft": "Frames are metal rings and bands in gold-tone and black finishes, hung with crystal bead chains or rectangular prisms in stepped tiers. The number of tiers, collar style and overall scale vary by design.",
+  "pos": "center 35%"
+ }
+]

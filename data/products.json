@@ -1,0 +1,448 @@
+[
+ {
+  "id": "macrame-tote-bag",
+  "slug": "macrame-tote-bag",
+  "name": "Macramé Tote Bag",
+  "category": "macrame-bags",
+  "shortDescription": "Open-weave tote with zigzag and knotted-bar bands and a braided shoulder handle.",
+  "description": "Open-weave tote with zigzag and knotted-bar bands and a braided shoulder handle. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/macrame-tote-bag-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Zigzag and twisted-knot pattern bands",
+   "Braided double handles",
+   "Fringed lower edge"
+  ]
+ },
+ {
+  "id": "crochet-capybara-bag",
+  "slug": "crochet-capybara-bag",
+  "name": "Crochet Capybara Granny-Square Bag",
+  "category": "crochet-bags",
+  "shortDescription": "Colourful granny-square tote with a crocheted capybara face in every square.",
+  "description": "Colourful granny-square tote with a crocheted capybara face in every square. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/crochet-capybara-bag-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Pastel pink, mint and blue squares",
+   "Brown-framed squares with 3D face appliqué",
+   "Wide crocheted handles"
+  ]
+ },
+ {
+  "id": "gold-bugle-bead-fringe",
+  "slug": "gold-bugle-bead-fringe",
+  "name": "Gold Bugle-Bead Fringe Trim",
+  "category": "beaded-trims",
+  "shortDescription": "Gold fringe trim with sequin-chain headings and dense bugle-bead drops.",
+  "description": "Gold fringe trim with sequin-chain headings and dense bugle-bead drops. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/gold-bugle-bead-fringe-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Three sequin-chain rows",
+   "Long bugle-bead fringe",
+   "For garment and décor finishing"
+  ]
+ },
+ {
+  "id": "black-bead-drop-trim",
+  "slug": "black-bead-drop-trim",
+  "name": "Black Bead-Drop Trim",
+  "category": "beaded-trims",
+  "shortDescription": "Black corded trim with bugle-bead rods ending in faceted bead drops.",
+  "description": "Black corded trim with bugle-bead rods ending in faceted bead drops. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/black-bead-drop-trim-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Corded heading",
+   "Rods with faceted bead terminals",
+   "Evening-wear styling"
+  ]
+ },
+ {
+  "id": "slate-macrame-wall-hanging",
+  "slug": "slate-macrame-wall-hanging",
+  "name": "Slate Macramé Wall Hanging",
+  "category": "macrame-wall-hangings",
+  "shortDescription": "Dense knotted panel on a wooden dowel falling into long cords with chunky accent knots.",
+  "description": "Dense knotted panel on a wooden dowel falling into long cords with chunky accent knots. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/slate-macrame-wall-hanging-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Wooden dowel top",
+   "Tight knotted header",
+   "Long cords with clustered knots"
+  ]
+ },
+ {
+  "id": "chevron-macrame-wall-hanging",
+  "slug": "chevron-macrame-wall-hanging",
+  "name": "Chevron Macramé Wall Hanging",
+  "category": "macrame-wall-hangings",
+  "shortDescription": "Chevron-patterned hanging with braided strands, tassels and a central lattice.",
+  "description": "Chevron-patterned hanging with braided strands, tassels and a central lattice. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/chevron-macrame-wall-hanging-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Layered chevron header",
+   "Two braids ending in tassels",
+   "Natural-toned finish"
+  ]
+ },
+ {
+  "id": "diamond-band-macrame-hanging",
+  "slug": "diamond-band-macrame-hanging",
+  "name": "Diamond-Band Macramé Wall Hanging",
+  "category": "macrame-wall-hangings",
+  "shortDescription": "Rows of braids, mesh and diamond motifs above a long fringe.",
+  "description": "Rows of braids, mesh and diamond motifs above a long fringe. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/diamond-band-macrame-hanging-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Braided and mesh bands",
+   "Diamond motifs",
+   "Long layered fringe"
+  ]
+ },
+ {
+  "id": "twin-fringe-macrame-hangings",
+  "slug": "twin-fringe-macrame-hangings",
+  "name": "Deep-Fringe Macramé Hangings",
+  "category": "macrame-wall-hangings",
+  "shortDescription": "Wide V-shaped hangings with deep fringe, shown in natural and two-tone versions.",
+  "description": "Wide V-shaped hangings with deep fringe, shown in natural and two-tone versions. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/twin-fringe-macrame-hangings-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Natural and two-tone versions shown",
+   "V-shaped fringe",
+   "Wood dowel hanger"
+  ]
+ },
+ {
+  "id": "hoop-macrame-brass-disc",
+  "slug": "hoop-macrame-brass-disc",
+  "name": "Hoop Macramé with Brass Disc",
+  "category": "macrame-wall-hangings",
+  "shortDescription": "Round hoop with rectangular cord geometry, curled fringe and a brass-tone disc.",
+  "description": "Round hoop with rectangular cord geometry, curled fringe and a brass-tone disc. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/hoop-macrame-brass-disc-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Wrapped hoop",
+   "Concentric rectangular cord weave",
+   "Brass-tone centre disc"
+  ]
+ },
+ {
+  "id": "half-moon-tassel-hanging",
+  "slug": "half-moon-tassel-hanging",
+  "name": "Half-Moon Tassel Wall Hanging",
+  "category": "macrame-wall-hangings",
+  "shortDescription": "Half-circle frame with radiating strings and layers of tassels.",
+  "description": "Half-circle frame with radiating strings and layers of tassels. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/half-moon-tassel-hanging-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Radiating string fan",
+   "Layered tassels",
+   "Sculptural silhouette"
+  ]
+ },
+ {
+  "id": "mandala-hoop-hanging",
+  "slug": "mandala-hoop-hanging",
+  "name": "Mandala Hoop Macramé",
+  "category": "macrame-wall-hangings",
+  "shortDescription": "Lotus-style knotted mandala inside a hoop with fringe along the lower arc.",
+  "description": "Lotus-style knotted mandala inside a hoop with fringe along the lower arc. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/mandala-hoop-hanging-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Petal-pattern knotwork",
+   "Open centre",
+   "Fringed lower edge"
+  ]
+ },
+ {
+  "id": "macrame-wall-shelf",
+  "slug": "macrame-wall-shelf",
+  "name": "Macramé Wall Shelf",
+  "category": "macrame-shelves",
+  "shortDescription": "Hanging wooden shelf with twisted side cords and a knotted back panel.",
+  "description": "Hanging wooden shelf with twisted side cords and a knotted back panel. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/macrame-wall-shelf-1.webp",
+   "assets/images/products/macrame-wall-shelf-2.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Wooden dowel and shelf board",
+   "Twisted suspension cords",
+   "Several back-panel designs shown"
+  ]
+ },
+ {
+  "id": "bead-chain-chandelier-gold",
+  "slug": "bead-chain-chandelier-gold",
+  "name": "Gold-Ring Bead-Chain Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Cascading crystal bead chains from a polished gold-tone crown ring.",
+  "description": "Cascading crystal bead chains from a polished gold-tone crown ring. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/bead-chain-chandelier-gold-1.webp",
+   "assets/images/products/bead-chain-chandelier-gold-2.webp",
+   "assets/images/products/bead-chain-chandelier-gold-3.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Crystal bead strands",
+   "Gold-tone rings",
+   "Single and multi-piece views"
+  ]
+ },
+ {
+  "id": "gold-tube-prism-chandelier",
+  "slug": "gold-tube-prism-chandelier",
+  "name": "Gold-Tube Prism Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Bead-chain canopy above a ring of gold tubes and tiered crystal prisms.",
+  "description": "Bead-chain canopy above a ring of gold tubes and tiered crystal prisms. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/gold-tube-prism-chandelier-1.webp",
+   "assets/images/products/gold-tube-prism-chandelier-2.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Gold tube ring",
+   "Bead-chain upper section",
+   "Tiered prism drops"
+  ]
+ },
+ {
+  "id": "black-gold-block-chandelier",
+  "slug": "black-gold-block-chandelier",
+  "name": "Black and Gold Block Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Black and gold block bands with a tall bead canopy and stepped prism tiers.",
+  "description": "Black and gold block bands with a tall bead canopy and stepped prism tiers. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/black-gold-block-chandelier-1.webp",
+   "assets/images/products/black-gold-block-chandelier-2.webp",
+   "assets/images/products/black-gold-block-chandelier-3.webp",
+   "assets/images/products/black-gold-block-chandelier-4.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Black and gold block detailing",
+   "Stepped prism tiers",
+   "Shown in several settings"
+  ]
+ },
+ {
+  "id": "grand-lit-bead-chandelier",
+  "slug": "grand-lit-bead-chandelier",
+  "name": "Grand Illuminated Bead Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Large bead-chain chandelier with a black-gold collar, shown lit.",
+  "description": "Large bead-chain chandelier with a black-gold collar, shown lit. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/grand-lit-bead-chandelier-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Large scale",
+   "Black-gold collar",
+   "Dense prism lower tiers"
+  ]
+ },
+ {
+  "id": "floor-standing-tiered-lamp",
+  "slug": "floor-standing-tiered-lamp",
+  "name": "Floor-Standing Tiered Prism Lamp",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Floor-standing tiered crystal-prism lamp on a gold-tone ring base.",
+  "description": "Floor-standing tiered crystal-prism lamp on a gold-tone ring base. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/floor-standing-tiered-lamp-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Gold-tone stand",
+   "Multiple prism tiers",
+   "Lit view shown"
+  ]
+ },
+ {
+  "id": "tall-prism-bead-chandelier",
+  "slug": "tall-prism-bead-chandelier",
+  "name": "Tall Prism and Bead Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Tall bead canopy over a wide ring and long hanging prisms.",
+  "description": "Tall bead canopy over a wide ring and long hanging prisms. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/tall-prism-bead-chandelier-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Tall silhouette",
+   "Long prism drops",
+   "Gold-tone ring tiers"
+  ]
+ },
+ {
+  "id": "ctp-1-tiered-prism",
+  "slug": "ctp-1-tiered-prism",
+  "name": "CTP-1 Tiered Prism Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Multi-ring tiered prism chandelier catalogued as CTP-1.",
+  "description": "Multi-ring tiered prism chandelier catalogued as CTP-1. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/ctp-1-tiered-prism-1.webp"
+  ],
+  "specifications": {
+   "Size": "34 × 24 inches approx"
+  },
+  "features": [
+   "Concentric prism rings",
+   "Catalogue code CTP-1"
+  ]
+ },
+ {
+  "id": "filigree-ring-prism",
+  "slug": "filigree-ring-prism",
+  "name": "Filigree-Ring Prism Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Hanging prism chandeliers with filigree and slatted gold bands.",
+  "description": "Hanging prism chandeliers with filigree and slatted gold bands. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/filigree-ring-prism-1.webp",
+   "assets/images/products/filigree-ring-prism-2.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Patterned gold ring",
+   "Chain suspension",
+   "Tiered prisms"
+  ]
+ },
+ {
+  "id": "slatted-band-prism",
+  "slug": "slatted-band-prism",
+  "name": "Slatted-Band Tiered Prism Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Spiral slatted gold canopy over stacked prism rings.",
+  "description": "Spiral slatted gold canopy over stacked prism rings. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/slatted-band-prism-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Spiral slatted canopy",
+   "Prism tiers"
+  ]
+ },
+ {
+  "id": "pink-prism-chandelier",
+  "slug": "pink-prism-chandelier",
+  "name": "Pink Prism Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Tiered chandelier with rose-tinted faceted prisms below a filigree ring.",
+  "description": "Tiered chandelier with rose-tinted faceted prisms below a filigree ring. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/pink-prism-chandelier-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Rose-tinted crystal",
+   "Filigree ring"
+  ]
+ },
+ {
+  "id": "crescent-band-chandelier",
+  "slug": "crescent-band-chandelier",
+  "name": "Crescent-Band Bead Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Crown-topped bead canopy with a crescent-blade gold band and teardrop terminals.",
+  "description": "Crown-topped bead canopy with a crescent-blade gold band and teardrop terminals. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/crescent-band-chandelier-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Crescent gold band",
+   "Teardrop crystals",
+   "Crown top"
+  ]
+ },
+ {
+  "id": "star-filigree-chandelier",
+  "slug": "star-filigree-chandelier",
+  "name": "Star-Shaped Filigree Chandelier",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Star-shaped filigree tiers with a bead-chain canopy.",
+  "description": "Star-shaped filigree tiers with a bead-chain canopy. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/star-filigree-chandelier-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Star-shaped tiers",
+   "Lattice gold work"
+  ]
+ },
+ {
+  "id": "square-bead-chandeliers",
+  "slug": "square-bead-chandeliers",
+  "name": "Square Bead Chandeliers",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Square-frame bead chandeliers in several sizes.",
+  "description": "Square-frame bead chandeliers in several sizes. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/square-bead-chandeliers-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Square profile",
+   "Bead curtains"
+  ]
+ },
+ {
+  "id": "bead-column-chandeliers",
+  "slug": "bead-column-chandeliers",
+  "name": "Cylindrical Bead-Column Chandeliers",
+  "category": "crystal-chandeliers",
+  "shortDescription": "Tall cylindrical bead-strand fixtures for event and hospitality spaces.",
+  "description": "Tall cylindrical bead-strand fixtures for event and hospitality spaces. Dimensions, finish and customisation options are confirmed on enquiry.",
+  "images": [
+   "assets/images/products/bead-column-chandeliers-1.webp"
+  ],
+  "specifications": {},
+  "features": [
+   "Cylindrical form",
+   "Suited to venues"
+  ]
+ }
+]
