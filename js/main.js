@@ -14,6 +14,7 @@
     ["about.html", "About"],
     ["products.html", "Products"],
     ["process.html", "Our Process"],
+    ['certificate.html','Certificate'],
     ["contact.html", "Contact"],
   ];
   $("#hdr").innerHTML =
